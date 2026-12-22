@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dostar School — концепт редизайна</title><link rel="icon" href="logo-dostarkids.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="c.css">
+<style>
+:root{--bg:#0f1022;--ink:#f4f3ff;--mut:#b0aed0;--o:#ff9f0a;--g:#2ecc71;--b:#3ea6f5;--r:#f4466a;--y:#ffd23f;--line:rgba(255,255,255,.1)}
+body{background:var(--bg);color:var(--ink)}.glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(700px 500px at 85% 10%,rgba(62,166,245,.22),transparent 60%),radial-gradient(600px 500px at 0 60%,rgba(244,70,106,.15),transparent 60%)}
+.brand{display:flex;gap:12px;align-items:center}.brand img{height:48px}.brand b{font-size:22px;letter-spacing:.08em}.brand span{display:block;font-size:var(--fs-xs);color:var(--mut)}
+.btn-y{background:var(--y);color:#1a1405}.btn-d{background:rgba(255,255,255,.08);border:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;padding:60px 0 0;align-items:center}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--o),var(--r),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:var(--fs-lg);color:#e6e4f7;margin:24px 0 36px;max-width:560px}.cta{display:flex;gap:16px;flex-wrap:wrap}
+.chips{display:flex;gap:12px;flex-wrap:wrap;margin-top:44px}.chip{padding:12px 20px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:var(--fs-sm);display:flex;gap:10px;align-items:center}.chip i{width:10px;height:10px;border-radius:50%}
+.arches{position:relative;display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.arch{border-radius:999px;overflow:hidden;box-shadow:0 30px 60px -30px #000;animation:fl 7s ease-in-out infinite}.arch:nth-child(2){margin-top:60px;animation-delay:-2s}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}@keyframes fl{50%{transform:translateY(-12px)}}
+.a1{aspect-ratio:.55}.a2{aspect-ratio:.55;background:linear-gradient(160deg,#3ea6f5,#7a4ee0);display:grid;place-items:center}.a2 img{width:70%;height:auto;object-fit:contain}
+.dot{position:absolute;border-radius:50%;animation:fl 6s ease-in-out infinite}.d1{width:40px;height:40px;background:var(--o);left:-14px;top:8%}.d2{width:36px;height:36px;background:var(--r);right:-6px;bottom:12%}
+.card{background:rgba(255,255,255,.05);border:1px solid var(--line)}.card p{color:var(--mut)}.card:hover{background:rgba(255,255,255,.09)}
+.ic{width:52px;height:52px;border-radius:50%;margin-bottom:40px;background:var(--c)}
+.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}.lg{border-radius:28px;padding:34px;text-align:center;background:rgba(255,255,255,.05);border:1px solid var(--line);transition:.3s}.lg:hover{transform:translateY(-6px)}
+.lg img{height:110px;width:auto;margin-bottom:20px}.lg h4{font-size:var(--fs-h4)}.lg p{color:var(--mut);font-size:var(--fs-sm)}
+.awards{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin-top:50px;padding:28px 34px;border-radius:28px;background:rgba(255,255,255,.05);border:1px solid var(--line)}.awards img{height:70px;background:#fff;border-radius:16px;padding:6px}.awards p{color:var(--mut);max-width:520px}
+.cta-b{margin-top:90px;border-radius:34px;padding:56px;background:linear-gradient(120deg,#3ea6f5,#7a4ee0 55%,#f4466a);display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}.cta-b .btn{justify-self:end;background:#fff;color:#111}
+.ph{display:grid;gap:8px;font-size:var(--fs-lg)}.ph a:hover{color:var(--y)}.eyebrow{color:var(--o)}.sub{color:var(--mut)}
+@media(max-width:1000px){.hero,.cta-b{grid-template-columns:1fr}.logos{grid-template-columns:1fr}.cta-b .btn{justify-self:start}}
+</style></head><body><div style="position:relative;overflow:hidden"><div class="glow"></div><div class="wrap" style="position:relative">
+<nav><a href="#" class="brand"><img src="logo-dostarkids.png" alt="Dostar School"><div><b>DOSTAR</b><span>School · Алматы</span></div></a>
+<div class="links"><a href="#levels">Ступени</a><a href="#why">О школе</a><a href="#contact">Контакты</a></div>
+<div class="r"><a href="tel:+77272331429">+7 (727) 233-14-29</a><a href="#contact" class="btn btn-y" style="padding:13px 24px">Записаться</a></div></nav>
+<header class="hero"><div><div class="eyebrow">Негосударственная школа · с 2000 года</div>
+<h1 style="margin-top:16px">Полный цикл образования — <em>от детского сада до аттестата</em></h1>
+<p class="lead">Dostar School — одна из самых современных негосударственных школ Алматы. Друзья, учителя и родители — одна команда.</p>
+<div class="cta"><a href="#contact" class="btn btn-y">Записаться на экскурсию</a><a href="#levels" class="btn btn-d">Программы</a></div>
+<div class="chips"><span class="chip"><i style="background:var(--o)"></i>Балабақша</span><span class="chip"><i style="background:var(--g)"></i>Бастауыш мектеп</span><span class="chip"><i style="background:var(--b)"></i>Орта мектеп</span><span class="chip"><i style="background:var(--r)"></i>Қосымша білім</span></div></div>
+<div class="arches"><div class="dot d1"></div><div class="dot d2"></div><div class="arch a1"><img src="home_background.jpg" alt="Ученики Dostar School" style="object-position:40% 50%"></div><div class="arch a2"><img src="logodostarlyceum.png" alt="Dostar Lyceum"></div></div></header>
+</div></div>
+<div class="wrap">
+<section id="levels"><div class="rv"><div class="eyebrow">Ступени обучения</div><h2>Каждому возрасту — своя программа</h2></div>
+<div class="logos"><div class="lg rv"><img src="logo-dostarkids.png" alt=""><h4>Dostar Kids</h4><p>Детский сад и подготовка к школе</p></div><div class="lg rv"><img src="logo-dostarjunior.png" alt=""><h4>Dostar Junior</h4><p>Начальная школа</p></div><div class="lg rv"><img src="logodostarlyceum.png" alt=""><h4>Dostar Lyceum</h4><p>Средняя школа и аттестация</p></div></div></section>
+<section id="why"><div class="rv"><div class="eyebrow">О школе</div><h2>Больше двадцати лет вместе</h2><p class="sub">«Достар» в переводе с казахского — «друзья». Это название — суть школы.</p></div>
+<div class="grid g3" style="margin-top:40px"><div class="card rv"><div class="ic" style="--c:var(--o)"></div><h4>С 2000 года</h4><p>Школа основана в мае 2000 года и развивается уже более двух десятилетий.</p></div>
+<div class="card rv"><div class="ic" style="--c:var(--b)"></div><h4>Казахский и русский</h4><p>Сайт и обучение школы на двух языках, английский язык в программе.</p></div>
+<div class="card rv"><div class="ic" style="--c:var(--r)"></div><h4>Кружки и секции</h4><p>Дополнительное образование: творчество, спорт, проекты.</p></div></div>
+<div class="awards rv"><img src="Unesco_2.png" alt="UNESCO"><img src="orden.png" alt=""><img src="lider_goda.png" alt=""><p>Школа входит в сеть ассоциированных школ ЮНЕСКО и отмечена наградами.</p></div></section>
+<div class="cta-b rv"><div><div class="eyebrow" style="color:#fff;opacity:.85">Приём открыт</div><h2 style="margin-top:10px">Приходите на экскурсию</h2><p style="opacity:.92">Познакомьтесь с учителями, посмотрите классы и задайте вопросы.</p></div><a class="btn" href="tel:+77272331429">Позвонить в школу</a></div>
+<section id="contact" style="padding-top:70px"><div class="grid g2"><div class="rv"><div class="eyebrow">Контакты</div><h2>Свяжитесь с нами</h2></div><div class="ph rv"><a href="tel:+77272331429">+7 (727) 233-14-29</a><a href="tel:+77272795674">+7 (727) 279-56-74</a><a href="mailto:dostar.school@mail.ru">dostar.school@mail.ru</a></div></div></section>
+<footer><div><b>DOSTAR School</b><p class="note">Неофициальная концепция редизайна, подготовленная как предложение. Название, логотипы и тексты принадлежат Dostar School.</p></div><div>dostar.edu.kz</div></footer></div>
+<div class="ribbon"><i></i> Redesign concept · demo</div><script src="c.js"></script></body></html>
