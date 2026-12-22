@@ -91,21 +91,29 @@ input.f,select.f{width:100%;background:#0b0c0f;border:1px solid var(--line);bord
 .stg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:20px}.stg div{border:1px solid var(--line);border-radius:10px;padding:12px 8px;text-align:center;font-size:var(--fs-xs);color:var(--mut);cursor:pointer}.stg div.on{background:#fff;color:#0e0f12;border-color:#fff}
 .sum{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:var(--fs-sm)}.sum.t{font-size:var(--fs-lg);font-weight:600}
 @media(max-width:1000px){.two{grid-template-columns:1fr}}@media(max-width:600px){.stg{grid-template-columns:1fr 1fr}.phone{width:100%}}
+
+.shell{display:grid;grid-template-columns:170px 1fr;margin-top:40px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg2);min-height:520px}
+.sbar{background:#0b0c0f;border-right:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:6px}.slogo img{width:100%;margin-bottom:14px}
+.sbar button{background:none;border:0;color:var(--mut);text-align:left;padding:11px 12px;border-radius:9px;font-family:inherit;font-size:var(--fs-sm);cursor:pointer}.sbar button.on{background:#1b1d22;color:#fff}.sbar small{margin-top:auto;color:var(--mut);font-size:var(--fs-xs)}
+.sbody{padding:26px}.pane{display:none}.pane.on{display:block}.ph5{font-size:var(--fs-md);margin:18px 0 8px}.pane>.kpis+.ph5{margin-top:26px}
+.two2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:10px}.jd{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
+.feed .row{cursor:default}.feed .row.sel{background:#1b1d22}.feed .row[data-j]{cursor:pointer}
+@media(max-width:800px){.shell{grid-template-columns:1fr}.sbar{flex-direction:row;overflow:auto;border-right:0;border-bottom:1px solid var(--line)}.slogo,.sbar small{display:none}.sbar button{white-space:nowrap}.two2{grid-template-columns:1fr}}
 </style></head><body>
 <div class="hero">
 <div class="top"><div class="wrap"><nav><a href="#"><img src="logo.png" alt="QS Autoservice by Qumarbek Serzhan"></a>
-<div class="links"><a href="#biz">Направления</a><a href="#booking">Запись</a><a href="#intake">Приёмка</a><a href="#order">Заказ авто</a><a href="#draw">Розыгрыши</a></div>
+<div class="links"><a href="#biz">Направления</a><a href="#app">Всё в одном окне</a></div>
 <a href="#contact" class="btn">Оставить заявку</a></nav></div></div>
 <div class="wrap"><div><h1>Весь бизнес QS<br>в одном сервисе</h1>
 <p class="lead">Заявки из Instagram, WhatsApp и Telegram, записи в автосервис и детейлинг, розыгрыши и клиентская база. Всё в одной панели.</p>
-<div class="cta"><a href="#panel" class="btn w">Смотреть панель</a><a href="#draw" class="btn">Попробовать розыгрыш</a></div></div>
+<div class="cta"><a href="#app" class="btn w">Смотреть панель</a><a href="#app" class="btn">Попробовать розыгрыш</a></div></div>
 <div class="mark"><img src="logo.png" alt="QS"></div></div></div>
 <div class="wrap">
 <section id="biz"><div class="ctr rv"><h2>Направления</h2><p class="sub">Услуги взяты из аккаунтов @qs_autoservice и @qs_detailing.kz</p></div>
 <div class="cards">
-<div class="card rv"><h4>QS Autoservice</h4><small>Шымкент, ул. Кожанова 1/10</small><div class="art">QS</div><ul><li>Ремонт ходовой части</li><li>Ремонт двигателей</li><li>Электрика</li></ul><a class="btn" href="#panel">Подробнее</a></div>
-<div class="card rv"><h4>QS Detailing</h4><small>Шымкент, ул. Кожанова 1/10</small><div class="art">D</div><ul><li>Полировка</li><li>Бронепленка</li><li>Химчистка</li><li>Шумоизоляция</li></ul><a class="btn" href="#panel">Подробнее</a></div>
-<div class="card rv"><h4>Розыгрыши</h4><small>Блог @qumarbek.s</small><div class="art">№</div><ul><li>Участие через бота</li><li>Проверка подписок</li><li>Честный выбор победителя</li></ul><a class="btn" href="#draw">Подробнее</a></div>
+<div class="card rv"><h4>QS Autoservice</h4><small>Шымкент, ул. Кожанова 1/10</small><div class="art">QS</div><ul><li>Ремонт ходовой части</li><li>Ремонт двигателей</li><li>Электрика</li></ul><a class="btn" href="#app">Подробнее</a></div>
+<div class="card rv"><h4>QS Detailing</h4><small>Шымкент, ул. Кожанова 1/10</small><div class="art">D</div><ul><li>Полировка</li><li>Бронепленка</li><li>Химчистка</li><li>Шумоизоляция</li></ul><a class="btn" href="#app">Подробнее</a></div>
+<div class="card rv"><h4>Розыгрыши</h4><small>Блог @qumarbek.s</small><div class="art">№</div><ul><li>Участие через бота</li><li>Проверка подписок</li><li>Честный выбор победителя</li></ul><a class="btn" href="#app">Подробнее</a></div>
 <div class="card rv"><h4>Авто под заказ</h4><small>Модуль, если актуально</small><div class="art">→</div><ul><li>Этапы заказа</li><li>Калькулятор стоимости</li><li>Статусы в Telegram</li></ul><a class="btn" href="#contact">Обсудить</a></div>
 </div>
 <div class="feat">
@@ -114,44 +122,29 @@ input.f,select.f{width:100%;background:#0b0c0f;border:1px solid var(--line);bord
 <div class="rv"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-4-7.5M21 4v5h-5"/></svg><h4>Статусы работ</h4><p>«Машина готова» в мессенджер</p></div>
 <div class="rv"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg><h4>Рассылки</h4><p>ТО, акции, розыгрыши</p></div>
 </div></section>
-<section id="panel"><div class="split rv"><div class="txt"><h2>Панель владельца</h2><p>Все заявки, записи и участники розыгрышей на одном экране, в том числе с телефона. Макет ниже показывает логику, данные в нём примерные.</p><a href="#contact" class="btn w">Обсудить</a></div>
-<div class="dash"><div class="dtop"><span>qs-hub / заявки</span><span>пример данных</span></div>
-<div class="kpis"><div class="kpi"><b>24</b><span>новых заявок</span></div><div class="kpi"><b>9</b><span>записей на неделю</span></div><div class="kpi"><b>3</b><span>к выдаче</span></div><div class="kpi"><b>1 250</b><span>участников</span></div></div>
-<table><thead><tr><th>Источник</th><th>Направление</th><th>Запрос</th><th>Статус</th></tr></thead><tbody>
-<tr><td>Instagram</td><td>Детейлинг</td><td>Бронепленка</td><td><span class="st">Новая</span></td></tr>
-<tr><td>WhatsApp</td><td>Автосервис</td><td>Диагностика ходовой</td><td><span class="st">В работе</span></td></tr>
-<tr><td>Telegram</td><td>Розыгрыш</td><td>Участие, номер выдан</td><td><span class="st">Готово</span></td></tr>
-<tr><td>Сайт</td><td>Автосервис</td><td>Замена масла</td><td><span class="st">Новая</span></td></tr></tbody></table></div></div></section>
-
-<section id="booking"><div class="ctr rv"><h2>Онлайн-запись: автосервис и детейлинг</h2><p class="sub">Выберите услугу и время. Заявка сразу попадает в панель мастера</p></div>
-<div class="two"><div class="box rv"><div class="tabs" id="dir"><button class="chip on" data-d="a">Автосервис</button><button class="chip" data-d="d">Детейлинг</button></div>
-<div class="lbl">Услуга</div><div class="tabs" id="svc"></div>
-<div class="lbl">Время</div><div class="tabs" id="slot"><button class="chip on">Завтра 10:00</button><button class="chip">Завтра 12:30</button><button class="chip">Завтра 15:00</button><button class="chip">Пт 11:00</button></div>
-<input class="f" id="nm" placeholder="Имя и номер телефона"><button class="btn w" id="bk" style="margin-top:14px;width:100%">Записаться</button></div>
-<div class="box rv"><h4>Панель мастера: новые записи</h4><p class="note" style="text-align:left">Тоже пример: в рабочей версии приходят реальные заявки</p><div class="feed" id="feed"><div class="row"><b>Бронепленка</b><span>Детейлинг · Instagram · Пт 11:00</span></div><div class="row"><b>Диагностика ходовой</b><span>Автосервис · WhatsApp · сегодня 16:00</span></div></div></div></div></section>
-<section id="intake"><div class="ctr rv"><h2>Приёмка автомобиля мастером</h2><p class="sub">Экран на телефоне работника: осмотр, фото, статус. Клиент получает уведомление сам</p></div>
-<div class="two"><div class="box rv"><div class="phone"><small>Приёмка · пример</small><h5>Седан, гос. номер 000 AAA 00</h5><small>Услуга: ремонт ходовой части</small>
-<div class="lbl">Чек-лист осмотра</div><div id="cl"><div class="ck"><i></i>Кузов без новых повреждений</div><div class="ck"><i></i>Пробег записан</div><div class="ck"><i></i>Личные вещи убраны</div><div class="ck"><i></i>Согласована работа</div></div>
-<div class="ph"><div>+ фото</div><div>+ фото</div><div>+ фото</div></div>
-<input class="f" placeholder="Комментарий мастера" style="margin:0 0 4px">
-<div class="steps" id="stp"><button class="on">Принята</button><button>В работе</button><button>Готова</button></div></div></div>
-<div class="box rv"><h4>Что получает клиент</h4><p class="note" style="text-align:left">Сообщение уходит в WhatsApp или Telegram автоматически</p><div class="msg" id="msg">Ваш автомобиль принят в QS. Мы сообщим о каждом этапе.</div>
-<ul style="list-style:none;color:var(--mut);font-size:var(--fs-sm);margin-top:18px"><li style="padding:8px 0;border-top:1px solid var(--line)">Акт приёмки с фото сохраняется в карточке авто</li><li style="padding:8px 0;border-top:1px solid var(--line)">История обслуживания хранится в базе клиента</li><li style="padding:8px 0;border-top:1px solid var(--line)">После выдачи клиенту приходит просьба об отзыве</li></ul></div></div></section>
-<section id="order"><div class="ctr rv"><h2>Авто под заказ</h2><p class="sub">Пример модуля. Включаем только если направление действительно есть у QS</p></div>
-<div class="two"><div class="box rv"><h4>Этапы заказа</h4><div class="stg" id="stg"><div class="on">Заявка</div><div>Подбор</div><div>Оплата</div><div>В пути</div><div>Выдача</div></div><div class="msg" id="smsg" style="margin-top:18px">Заявка принята. Менеджер уточнит пожелания.</div></div>
-<div class="box rv"><h4>Калькулятор (условный)</h4><p class="note" style="text-align:left">Ставки в демо условные, реальные задаёт владелец</p>
-<select class="f" id="cn"><option value="900">Страна: Китай</option><option value="1100">Страна: Грузия</option><option value="800">Страна: ОАЭ</option></select>
-<input class="f" id="pr" type="number" value="10000" placeholder="Цена авто, $">
-<div style="margin-top:14px"><div class="sum"><span>Цена авто</span><span id="c1"></span></div><div class="sum"><span>Доставка</span><span id="c2"></span></div><div class="sum"><span>Таможня (условно 20%)</span><span id="c3"></span></div><div class="sum t"><span>Итого</span><span id="c4"></span></div></div></div></div></section>
-<section id="draw"><div class="ctr rv"><h2>Розыгрыш, который собирает клиентов</h2><p class="sub">Нажмите кнопку: демо выберет случайный номер из примерного списка</p></div>
-<div class="draw"><div class="box rv"><h4>Как это работает</h4><ul><li>Подписчик пишет боту и получает номер</li><li>Бот проверяет подписку на аккаунты</li><li>Победитель выбирается случайно</li><li>Результат публикуется с журналом</li><li>Контакты остаются в базе для рассылок</li></ul></div>
-<div class="box rv"><small style="color:var(--mut)">Победитель (демо)</small><div class="win" id="w">№ —</div><button class="btn w" id="go">Выбрать победителя</button><p class="note" style="text-align:left">Случайный номер из 1 250 примерных участников</p></div></div></section>
+<section id="app"><div class="ctr rv"><h2>Всё в одном окне</h2><p class="sub">Попробуйте: запишите клиента, примите машину, проведите розыгрыш. Всё связано между собой, никуда переходить не нужно</p></div>
+<div class="shell rv"><div class="sbar"><div class="slogo"><img src="logo.png" alt="QS"></div>
+<button class="on" data-t="ov">Обзор</button><button data-t="bk">Запись</button><button data-t="in">Приёмка</button><button data-t="or">Заказ авто</button><button data-t="dr">Розыгрыш</button><button data-t="cl">Клиенты</button><small>пример данных</small></div>
+<div class="sbody">
+<div class="pane on" id="p-ov"><div class="kpis"><div class="kpi"><b id="k1">0</b><span>новых записей</span></div><div class="kpi"><b id="k2">0</b><span>в работе</span></div><div class="kpi"><b id="k3">0</b><span>готовы к выдаче</span></div><div class="kpi"><b id="k4">0</b><span>участников розыгрыша</span></div></div>
+<h5 class="ph5">Что происходит сейчас</h5><div class="feed" id="log"></div></div>
+<div class="pane" id="p-bk"><h5 class="ph5">Новая запись (так это видит клиент на сайте или в боте)</h5><div class="tabs" id="dir"><button class="chip on" data-d="a">Автосервис</button><button class="chip" data-d="d">Детейлинг</button></div>
+<div class="lbl">Услуга</div><div class="tabs" id="svc"></div><div class="lbl">Время</div><div class="tabs" id="slot"><button class="chip on">Завтра 10:00</button><button class="chip">Завтра 12:30</button><button class="chip">Завтра 15:00</button><button class="chip">Пт 11:00</button></div>
+<input class="f" id="nm" placeholder="Имя клиента"><button class="btn w" id="bk" style="margin-top:14px">Записать</button><p class="note" id="bkn" style="text-align:left"></p></div>
+<div class="pane" id="p-in"><h5 class="ph5">Приёмка (экран мастера). Выберите автомобиль из записей</h5><div id="jobs" class="feed"></div>
+<div id="jd" class="jd" style="display:none"><div class="lbl" id="jt"></div><div id="cl"><div class="ck"><i></i>Кузов осмотрен, повреждения отмечены</div><div class="ck"><i></i>Пробег записан</div><div class="ck"><i></i>Личные вещи убраны</div><div class="ck"><i></i>Работа согласована с клиентом</div></div>
+<div class="ph"><div>+ фото</div><div>+ фото</div><div>+ фото</div></div><div class="steps" id="stp"><button data-s="1">Принята</button><button data-s="2">В работе</button><button data-s="3">Готова</button></div><div class="lbl">Клиент получит сообщение</div><div class="msg" id="msg">Выберите статус</div></div></div>
+<div class="pane" id="p-or"><h5 class="ph5">Заказ авто (пример модуля)</h5><div class="two2"><div><select class="f" id="cn"><option value="900">Китай</option><option value="1100">Грузия</option><option value="800">ОАЭ</option></select><input class="f" id="pr" type="number" value="10000"><input class="f" id="on" placeholder="Имя клиента"><button class="btn w" id="ob" style="margin-top:14px">Создать заказ</button></div>
+<div><div class="sum"><span>Цена авто</span><span id="c1"></span></div><div class="sum"><span>Доставка (условно)</span><span id="c2"></span></div><div class="sum"><span>Таможня (условно 20%)</span><span id="c3"></span></div><div class="sum t"><span>Итого</span><span id="c4"></span></div></div></div><div class="lbl">Этап заказа</div><div class="stg" id="stg"><div class="on">Заявка</div><div>Подбор</div><div>Оплата</div><div>В пути</div><div>Выдача</div></div><p class="note" id="onn" style="text-align:left">Ставки условные, реальные задаёт владелец</p></div>
+<div class="pane" id="p-dr"><h5 class="ph5">Розыгрыш</h5><div class="win" id="w">№ —</div><div class="tabs"><button class="btn" id="ad">+ Участник через бота</button><button class="btn w" id="go">Выбрать победителя</button></div><p class="note" id="drn" style="text-align:left">Каждый участник попадает в общую базу клиентов</p></div>
+<div class="pane" id="p-cl"><h5 class="ph5">Единая база клиентов</h5><div id="cls" class="feed"></div></div>
+</div></div></section>
 <section id="why"><div class="ctr rv"><h2>Сильная аудитория уже есть</h2><p class="sub">Данные из открытых профилей Instagram</p></div>
 <div class="stats rv"><div><b>311 тыс.</b><span>подписчиков в блоге</span></div><div><b>36,6 тыс.</b><span>QS Autoservice</span></div><div><b>19,3 тыс.</b><span>QS Detailing</span></div><div><b>2</b><span>направления в одном месте</span></div></div></section>
 <div class="cta-b rv" id="contact"><div><h2>Покажу, как это будет работать для QS</h2><p>Это концепт. Начнём с одного направления и соберём то, что даст отдачу быстрее всего. Стоимость обсудим после уточнения задач.</p></div><a class="btn w" href="https://wa.me/77475776440">Написать Руслану</a></div>
 </div>
 <footer><div class="wrap"><div class="fg"><div><img src="logo.png" alt="QS"><p>Единый сервис для бизнеса QS, Шымкент.</p></div>
-<div><h5>Направления</h5><a href="#biz">Автосервис</a><a href="#biz">Детейлинг</a><a href="#draw">Розыгрыши</a></div>
+<div><h5>Направления</h5><a href="#biz">Автосервис</a><a href="#biz">Детейлинг</a><a href="#app">Розыгрыши</a></div>
 <div><h5>Instagram</h5><a href="https://www.instagram.com/qumarbek.s/">@qumarbek.s</a><a href="https://www.instagram.com/qs_autoservice/">@qs_autoservice</a><a href="https://www.instagram.com/qs_detailing.kz/">@qs_detailing.kz</a></div>
 <div><h5>Автор концепта</h5><p>Исин Руслан, Алматы</p><a href="https://ruxxl.github.io/portfolio/">Портфолио</a><a href="https://wa.me/77475776440">WhatsApp +7 747 577 6440</a><a href="https://t.me/ISNRUS">Telegram @ISNRUS</a></div></div>
 <div class="legal">Неофициальный концепт. Логотип и названия взяты из открытых Instagram-аккаунтов, данные в панели примерные. Не является готовой системой.</div></div></footer>
@@ -159,20 +152,37 @@ input.f,select.f{width:100%;background:#0b0c0f;border:1px solid var(--line);bord
 <script>
 var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
-document.getElementById('go').onclick=function(){var w=document.getElementById('w'),n=0,t=setInterval(function(){w.textContent='№ '+(1+Math.floor(Math.random()*1250));if(++n>14)clearInterval(t)},70)};
-
+var $=function(i){return document.getElementById(i)};
 var SV={a:['Диагностика','Ходовая часть','Двигатель','Электрика'],d:['Полировка','Бронепленка','Химчистка','Шумоизоляция']},cd='a';
+var jobs=[{n:'Азамат',d:'Детейлинг',s:'Бронепленка',t:'Пт 11:00',st:0},{n:'Ерлан',d:'Автосервис',s:'Диагностика ходовой',t:'Завтра 10:00',st:2}];
+var cls={'Азамат':['Запись: Бронепленка'],'Ерлан':['Запись: Диагностика ходовой','Статус: в работе']};
+var parts=1250,names=['Айдос','Динара','Нурлан','Мадина','Арман'],logs=[['Instagram','Новая заявка: Азамат, бронепленка'],['WhatsApp','Ерлан: автомобиль принят в работу']],orders=0;
+var ST=['Новая','Принята','В работе','Готова'],MS=['','Ваш автомобиль принят в QS. Мы сообщим о каждом этапе.','Работа началась. Мастер уже занимается вашим автомобилем.','Автомобиль готов! Можно забирать. Оставьте, пожалуйста, отзыв.'];
+function addc(n,x){(cls[n]=cls[n]||[]).push(x)}
+function lg(a,b){logs.unshift([a,b]);rend()}
+function rend(){
+ $('k1').textContent=jobs.filter(function(j){return j.st<2}).length;$('k2').textContent=jobs.filter(function(j){return j.st==2}).length;$('k3').textContent=jobs.filter(function(j){return j.st==3}).length;$('k4').textContent=parts.toLocaleString('ru');
+ $('log').innerHTML=logs.slice(0,6).map(function(l,i){return '<div class="row'+(i==0?' new':'')+'"><b>'+l[1]+'</b><span>'+l[0]+'</span></div>'}).join('');
+ $('jobs').innerHTML=jobs.map(function(j,i){return '<div class="row'+(i==sj?' sel':'')+'" data-j="'+i+'"><b>'+j.n+' · '+j.s+'</b><span>'+j.d+' · '+j.t+' · '+ST[j.st]+'</span></div>'}).join('');
+ $('cls').innerHTML=Object.keys(cls).map(function(k){return '<div class="row"><b>'+k+'</b><span>'+cls[k].slice(-3).join(' · ')+'</span></div>'}).join('')}
+var sj=-1;
+function rs(){$('svc').innerHTML=SV[cd].map(function(x,i){return '<button class="chip'+(i?'':' on')+'">'+x+'</button>'}).join('')}
 function chips(el){el.onclick=function(e){if(e.target.classList.contains('chip')){[].forEach.call(el.children,function(c){c.classList.remove('on')});e.target.classList.add('on')}}}
-function rs(){var el=document.getElementById('svc');el.innerHTML=SV[cd].map(function(x,i){return '<button class="chip'+(i?'':' on')+'">'+x+'</button>'}).join('')}
-rs();['svc','slot'].forEach(function(i){chips(document.getElementById(i))});
-document.getElementById('dir').onclick=function(e){var d=e.target.dataset.d;if(!d)return;cd=d;[].forEach.call(this.children,function(c){c.classList.toggle('on',c===e.target)});rs()};
-document.getElementById('bk').onclick=function(){var v=function(id){return document.querySelector('#'+id+' .on').textContent},n=document.getElementById('nm').value||'Новый клиент';
-var r=document.createElement('div');r.className='row new';r.innerHTML='<b></b><span></span>';r.children[0].textContent=v('svc');r.children[1].textContent=(cd=='a'?'Автосервис':'Детейлинг')+' · сайт · '+v('slot')+' · '+n;document.getElementById('feed').prepend(r)};
-document.getElementById('cl').onclick=function(e){var c=e.target.closest('.ck');if(c){c.classList.toggle('on');c.firstChild.textContent=c.classList.contains('on')?'✓':''}};
-var M=['Ваш автомобиль принят в QS. Мы сообщим о каждом этапе.','Работа началась. Мастер уже занимается вашим автомобилем.','Автомобиль готов! Можно забирать. Оставьте, пожалуйста, отзыв.'];
-document.getElementById('stp').onclick=function(e){var i=[].indexOf.call(this.children,e.target);if(i<0)return;[].forEach.call(this.children,function(c,k){c.classList.toggle('on',k===i)});document.getElementById('msg').textContent=M[i]};
+rs();chips($('svc'));chips($('slot'));
+$('dir').onclick=function(e){var d=e.target.dataset.d;if(!d)return;cd=d;[].forEach.call(this.children,function(c){c.classList.toggle('on',c===e.target)});rs()};
+document.querySelector('.sbar').onclick=function(e){var t=e.target.dataset.t;if(!t)return;[].forEach.call(this.querySelectorAll('button'),function(b){b.classList.toggle('on',b===e.target)});[].forEach.call(document.querySelectorAll('.pane'),function(p){p.classList.toggle('on',p.id=='p-'+t)});rend()};
+$('bk').onclick=function(){var n=$('nm').value||'Новый клиент',v=function(i){return document.querySelector('#'+i+' .on').textContent},d=cd=='a'?'Автосервис':'Детейлинг';
+ jobs.unshift({n:n,d:d,s:v('svc'),t:v('slot'),st:0});if(sj>=0)sj++;addc(n,'Запись: '+v('svc'));lg('Сайт','Новая запись: '+n+', '+v('svc').toLowerCase());$('bkn').textContent='Готово! Запись уже в «Приёмке» и в «Клиентах».'};
+$('jobs').onclick=function(e){var r=e.target.closest('[data-j]');if(!r)return;sj=+r.dataset.j;var j=jobs[sj];$('jd').style.display='block';$('jt').textContent=j.n+' · '+j.s;$('msg').textContent=MS[j.st]||'Выберите статус';sst();rend()};
+function sst(){var j=jobs[sj];[].forEach.call($('stp').children,function(b){b.classList.toggle('on',+b.dataset.s==j.st)})}
+$('stp').onclick=function(e){var s=e.target.dataset.s;if(!s||sj<0)return;var j=jobs[sj];j.st=+s;$('msg').textContent=MS[s];addc(j.n,'Статус: '+ST[s].toLowerCase());lg('Мастер',j.n+': '+ST[s].toLowerCase()+', клиенту отправлено уведомление');sst()};
+$('cl').onclick=function(e){var c=e.target.closest('.ck');if(c){c.classList.toggle('on');c.firstChild.textContent=c.classList.contains('on')?'✓':''}};
 var SM=['Заявка принята. Менеджер уточнит пожелания.','Подобраны варианты, клиент выбирает.','Оплата подтверждена, заказ оформлен.','Автомобиль в пути. Статус виден в Telegram.','Автомобиль готов к выдаче.'];
-document.getElementById('stg').onclick=function(e){var i=[].indexOf.call(this.children,e.target);if(i<0)return;[].forEach.call(this.children,function(c,k){c.classList.toggle('on',k<=i&&k===i)});document.getElementById('smsg').textContent=SM[i]};
-function calc(){var p=+document.getElementById('pr').value||0,d=+document.getElementById('cn').value,t=p*.2,f=function(x){return '$'+Math.round(x).toLocaleString('ru')};c1.textContent=f(p);c2.textContent=f(d);c3.textContent=f(t);c4.textContent=f(p+d+t)}
-pr.oninput=cn.onchange=calc;calc();
+$('stg').onclick=function(e){var i=[].indexOf.call(this.children,e.target);if(i<0)return;[].forEach.call(this.children,function(c,k){c.classList.toggle('on',k===i)});$('onn').textContent=SM[i]};
+function calc(){var p=+$('pr').value||0,d=+$('cn').value,t=p*.2,f=function(x){return '$'+Math.round(x).toLocaleString('ru')};$('c1').textContent=f(p);$('c2').textContent=f(d);$('c3').textContent=f(t);$('c4').textContent=f(p+d+t)}
+$('pr').oninput=$('cn').onchange=calc;calc();
+$('ob').onclick=function(){var n=$('on').value||'Новый клиент';orders++;addc(n,'Заказ авто: '+$('cn').selectedOptions[0].text);lg('Сайт','Заказ авто: '+n+', '+$('cn').selectedOptions[0].text+', итого '+$('c4').textContent);$('onn').textContent='Заказ создан, клиент в общей базе.'};
+$('go').onclick=function(){var w=$('w'),n=0,t=setInterval(function(){w.textContent='№ '+(1+Math.floor(Math.random()*parts));if(++n>14){clearInterval(t);lg('Розыгрыш','Победитель выбран: '+w.textContent+', результат в журнале')}},70)};
+$('ad').onclick=function(){parts++;var n=names[parts%names.length];addc(n,'Участвует в розыгрыше');lg('Telegram-бот','Новый участник: '+n+', номер выдан');$('drn').textContent='Участников: '+parts.toLocaleString('ru')+'. Контакт сохранён в базе клиентов.'};
+rend();
 </script></body></html>
