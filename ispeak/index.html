@@ -2,67 +2,79 @@
 <title>iSpeak — английский для взрослых в Алматы · концепт редизайна</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="c.css">
 <style>
-:root{--n:#12264d;--r:#d62839;--bg:#f7f8fc;--line:#e1e5f0;--mut:#5a6480}
-body{background:var(--bg);color:var(--n)}
-.top{background:linear-gradient(135deg,#0d1c3d,#1b3a7a 65%,#2c56ad);color:#fff;border-radius:0 0 44px 44px;position:relative;overflow:hidden;padding-bottom:80px}
-.top::before{content:"";position:absolute;width:220px;height:560px;border-radius:999px;background:rgba(255,255,255,.07);right:8%;top:-150px;transform:rotate(24deg)}
-.top::after{content:"";position:absolute;width:150px;height:380px;border-radius:999px;background:rgba(214,40,57,.35);right:24%;bottom:-190px;transform:rotate(24deg)}
-.top .wrap{position:relative}.brand{display:flex;align-items:center;gap:12px}.brand img{height:46px;background:#fff;border-radius:10px;padding:4px 8px}.brand span{font-size:var(--fs-xs);opacity:.8;display:block;line-height:1.2}
-.btn-r{background:var(--r);color:#fff}.btn-w{background:#fff;color:var(--n)}.btn-o{border:1px solid rgba(255,255,255,.4);color:#fff}.btn-g{background:#25d366;color:#fff}
-.hero{padding:70px 0 0;max-width:780px}h1{margin:18px 0 24px}.lead{font-size:var(--fs-lg);opacity:.92;margin-bottom:36px;max-width:640px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}.eyebrow{color:var(--r)}.top .eyebrow{color:#ff8b97}.sub{color:var(--mut)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:-46px;position:relative}
-.st{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 20px 50px -34px rgba(20,40,100,.55)}
-.st b{display:block;font-size:34px;color:var(--r);letter-spacing:-.02em;line-height:1.15}.st span{color:var(--mut);font-size:var(--fs-sm)}
-.card{background:#fff;border:1px solid var(--line)}.card p{color:var(--mut)}.card:hover{box-shadow:0 24px 50px -30px rgba(20,40,100,.55)}
-.num{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#fde8ea;color:var(--r);font-weight:600;margin-bottom:22px}
-.steps{counter-reset:s}.steps .card::before{counter-increment:s;content:"0" counter(s);display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--n);color:#fff;font-weight:600;margin-bottom:24px}
-.formats .card h4{color:var(--n)}
-.cta-b{margin-top:90px;border-radius:34px;padding:54px;background:linear-gradient(120deg,#0d1c3d,#2c56ad);color:#fff;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
-.cta-b .btn{justify-self:end}
-.contact{margin-top:90px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact p{margin:0 0 6px;color:var(--n)}
-@media(max-width:1000px){.stats,.cta-b,.contact{grid-template-columns:1fr 1fr}.cta-b .btn{justify-self:start}}
-@media(max-width:600px){.stats,.cta-b,.contact{grid-template-columns:1fr}.cta-b{padding:32px}}
+:root{--ink:#17171c;--lime:#d6f76a;--lav:#cfcdff;--lav2:#e9e8ff;--mut:#62626e;--line:#e8e8ef}
+body{background:#fff;color:var(--ink)}
+nav{padding:26px 0}.brand{display:flex;align-items:center;gap:12px}.brand img{height:44px}.brand span{font-size:var(--fs-xs);color:var(--mut);line-height:1.2}
+.btn-k{background:var(--ink);color:#fff;border-radius:12px}.btn-l{border:1px solid var(--ink);color:var(--ink);border-radius:12px;background:transparent}.btn-g{background:#25d366;color:#fff;border-radius:12px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:40px 0 20px}
+h1{margin:0 0 22px;font-size:var(--fs-h1);letter-spacing:-.03em}h1 mark{background:var(--lime);padding:0 .16em;border-radius:14px}
+.lead{font-size:var(--fs-lg);color:var(--mut);max-width:520px;margin-bottom:34px}.cta{display:flex;gap:12px;flex-wrap:wrap}
+.tag{display:inline-block;font-size:var(--fs-xs);font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:99px;background:var(--lav2);margin-bottom:22px}
+.bento{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:14px}
+.b{border-radius:28px;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;min-height:150px}
+.b b{display:block;font-size:44px;line-height:1;letter-spacing:-.03em}.b span{font-size:var(--fs-sm);margin-top:8px;opacity:.8}
+.b.lime{background:var(--lime)}.b.lav{background:var(--lav)}.b.dark{background:var(--ink);color:#fff}
+.b.art{grid-row:span 2;background:var(--lav);position:relative;overflow:hidden;padding:0;justify-content:flex-start}
+.art svg{width:100%;height:100%;display:block}
+.chat{display:flex;flex-direction:column;gap:10px;justify-content:center;align-items:stretch;background:var(--ink);color:#fff}
+.chat p{font-size:var(--fs-sm);padding:11px 15px;border-radius:16px;max-width:92%}.chat .a{background:var(--lime);color:var(--ink);border-bottom-right-radius:4px}.chat .c{background:#fff;color:var(--ink);border-bottom-left-radius:4px}
+.ph{background:var(--lav);display:flex;justify-content:center;align-items:center;text-align:center}.ph img{height:46px;background:#fff;border-radius:12px;padding:5px 9px}
+section{padding:96px 0 0}.eyebrow{color:var(--ink);background:var(--lav2);display:inline-block;padding:8px 14px;border-radius:99px;letter-spacing:.12em}
+.sub{color:var(--mut)}
+.card{background:#fff;border:1px solid var(--line);border-radius:28px}.card p{color:var(--mut)}.card:hover{transform:translateY(-5px);border-color:var(--ink)}
+.card.lime{background:var(--lime);border-color:var(--lime)}.card.lime p{color:#3a4414}.card.lav{background:var(--lav);border-color:var(--lav)}.card.lav p{color:#3a3a66}.card.dark{background:var(--ink);color:#fff;border-color:var(--ink)}.card.dark p{color:#c9c9d3}
+.n{font-size:var(--fs-sm);font-weight:600;opacity:.6;margin-bottom:40px;display:block}
+.cta-b{margin-top:96px;border-radius:36px;padding:56px;background:var(--lime);display:grid;grid-template-columns:1.4fr .6fr;gap:30px;align-items:center}.cta-b .btn{justify-self:end}
+.contact{margin-top:96px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.contact p{margin:0 0 6px;color:var(--ink)}
+footer{border-top:1px solid var(--line);margin-top:80px;padding-top:30px}
+@media(max-width:1000px){.hero,.cta-b,.contact{grid-template-columns:1fr}.cta-b .btn{justify-self:start}.g3{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.g3{grid-template-columns:1fr}.cta-b{padding:32px}.b b{font-size:34px}}
 </style></head><body>
-<div class="top"><div class="wrap">
+<div class="wrap">
 <nav><a href="#" class="brand"><img src="logo.png" alt="iSpeak"><span>Языковой центр<br>Алматы</span></a>
 <div class="links"><a href="#courses">Курсы</a><a href="#method">Методика</a><a href="#formats">Форматы</a><a href="#contact">Контакты</a></div>
-<div class="r"><a href="https://wa.me/77014348816" class="btn btn-g" style="padding:13px 22px">WhatsApp</a></div></nav>
-<header class="hero"><div class="eyebrow">Английский для взрослых · с 16 лет</div>
-<h1>Английский просто о сложном</h1>
-<p class="lead">Заговорить быстрее, без зубрёжки. Интенсивные курсы по методике, созданной специально для взрослых, с сертификатом по итогам каждого модуля.</p>
-<div class="cta"><a href="https://wa.me/77014348816" class="btn btn-r">Записаться в WhatsApp</a><a href="#method" class="btn btn-o">О методике</a></div></header>
-</div></div>
-<div class="wrap">
-<div class="stats"><div class="st rv"><b>16 занятий</b><span>в одном учебном модуле</span></div><div class="st rv"><b>1,5 часа</b><span>длится каждое занятие</span></div><div class="st rv"><b>С 16 лет</b><span>без ограничения по возрасту</span></div><div class="st rv"><b>Бесплатно</b><span>авторский учебник-тетрадь</span></div></div>
-<section id="courses"><div class="rv"><div class="eyebrow">Обучение</div><h2>Что вас ждёт на курсе</h2><p class="sub">Всё, что важно, чтобы быстро начать говорить и понимать речь.</p></div>
+<div class="r"><a href="https://wa.me/77014348816" class="btn btn-k" style="padding:13px 22px">Записаться</a></div></nav>
+<header class="hero">
+<div><span class="tag">Английский для взрослых · с 16 лет</span>
+<h1>Английский <mark>просто</mark> о сложном</h1>
+<p class="lead">Заговорить быстрее, без зубрёжки. Интенсивные курсы по методике для взрослых, с сертификатом по итогам каждого модуля.</p>
+<div class="cta"><a href="https://wa.me/77014348816" class="btn btn-k">Записаться в WhatsApp</a><a href="#method" class="btn btn-l">О методике</a></div></div>
+<div class="bento">
+<div class="b art rv"><svg viewBox="0 0 300 330" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="330" fill="#cfcdff"/><circle cx="210" cy="90" r="64" fill="#d6f76a"/><path d="M0 250 Q90 200 150 240 T300 220 V330 H0Z" fill="#e9e8ff"/><path d="M0 290 Q100 250 170 285 T300 270 V330 H0Z" fill="#17171c"/><g fill="#17171c"><rect x="60" y="70" width="104" height="22" rx="11"/><rect x="60" y="104" width="76" height="22" rx="11"/><rect x="60" y="138" width="120" height="22" rx="11" opacity=".18"/></g></svg></div>
+<div class="b lime rv"><b>1,5 ч</b><span>длится каждое занятие</span></div>
+<div class="b dark rv"><b>16</b><span>занятий в одном модуле</span></div>
+<div class="b chat rv"><p class="a">Hey! I want to speak English!</p><p class="c">Let’s do it!</p></div>
+<div class="b ph rv"><img src="logo.png" alt=""></div>
+</div>
+</header>
+<section id="courses"><div class="rv"><span class="eyebrow">Обучение</span><h2>Что вас ждёт на курсе</h2><p class="sub">Всё, чтобы быстро начать говорить и понимать речь.</p></div>
 <div class="grid g3" style="margin-top:40px">
-<div class="card rv"><div class="num">01</div><h4>Интенсивные занятия</h4><p>Компактные модули от начального до продвинутого уровня.</p></div>
-<div class="card rv"><div class="num">02</div><h4>Преподаватель-практик</h4><p>Индивидуальный подход к каждому ученику.</p></div>
-<div class="card rv"><div class="num">03</div><h4>Авторский учебник</h4><p>Рабочая тетрадь выдаётся бесплатно, книги никто не продаёт.</p></div>
-<div class="card rv"><div class="num">04</div><h4>Актуальные темы</h4><p>Примеры из реальной жизни, без «Зоопарка» и «Кухонной посуды».</p></div>
-<div class="card rv"><div class="num">05</div><h4>Тестирование и сертификат</h4><p>По окончании модуля комплексный тест и сертификат с итоговым баллом.</p></div>
-<div class="card rv"><div class="num">06</div><h4>Гарантированные навыки</h4><p>После каждого учебного модуля вы получаете понятный результат.</p></div>
+<div class="card lime rv"><span class="n">01</span><h4>Интенсивные занятия</h4><p>Компактные модули от начального до продвинутого уровня.</p></div>
+<div class="card rv"><span class="n">02</span><h4>Преподаватель-практик</h4><p>Индивидуальный подход к каждому ученику.</p></div>
+<div class="card lav rv"><span class="n">03</span><h4>Авторский учебник</h4><p>Рабочая тетрадь бесплатно, книги никто не продаёт.</p></div>
+<div class="card rv"><span class="n">04</span><h4>Актуальные темы</h4><p>Примеры из реальной жизни, без «Зоопарка» и «Кухонной посуды».</p></div>
+<div class="card dark rv"><span class="n">05</span><h4>Тест и сертификат</h4><p>По окончании модуля тест и сертификат с итоговым баллом.</p></div>
+<div class="card rv"><span class="n">06</span><h4>Гарантированные навыки</h4><p>После каждого модуля вы получаете понятный результат.</p></div>
 </div></section>
-<section id="method"><div class="rv"><div class="eyebrow">Методика</div><h2>Принципы обучения</h2></div>
-<div class="grid g3 steps" style="margin-top:40px">
-<div class="card rv"><h4>Компактность и гибкость</h4><p>Модуль из 16 занятий по полтора часа.</p></div>
+<section id="method"><div class="rv"><span class="eyebrow">Методика</span><h2>Принципы обучения</h2></div>
+<div class="grid g3" style="margin-top:40px">
+<div class="card lav rv"><h4>Компактность и гибкость</h4><p>Модуль из 16 занятий по полтора часа.</p></div>
 <div class="card rv"><h4>Автоматизм</h4><p>Каждый урок построен так, чтобы вы повторяли предыдущие темы.</p></div>
 <div class="card rv"><h4>Частотность</h4><p>Только самые употребляемые слова и конструкции.</p></div>
 <div class="card rv"><h4>Комбинаторный принцип</h4><p>Словарь растёт за счёт сочетаний с одним словом, а не зубрёжки.</p></div>
-<div class="card rv"><h4>Психомоторика</h4><p>Вы ведёте конспект своей рукой вместе с преподавателем.</p></div>
+<div class="card lime rv"><h4>Психомоторика</h4><p>Вы ведёте конспект своей рукой вместе с преподавателем.</p></div>
 <div class="card rv"><h4>Толерантность</h4><p>Свобода владения языком важнее книжной «правильности».</p></div>
 </div></section>
-<section id="formats" class="formats"><div class="rv"><div class="eyebrow">Форматы</div><h2>Выберите, как учиться</h2></div>
+<section id="formats"><div class="rv"><span class="eyebrow">Форматы</span><h2>Выберите, как учиться</h2></div>
 <div class="grid g3" style="margin-top:40px">
-<div class="card rv"><h4>Интенсивные курсы</h4><p>Групповые занятия по модулям.</p></div>
-<div class="card rv"><h4>Коучинг и репетиторство</h4><p>Индивидуальное обучение и тематические занятия по запросу.</p></div>
-<div class="card rv"><h4>Корпоративным клиентам</h4><p>Английский язык и тренинги для команд.</p></div>
+<div class="card dark rv"><h4>Интенсивные курсы</h4><p>Групповые занятия по модулям.</p></div>
+<div class="card lav rv"><h4>Коучинг и репетиторство</h4><p>Индивидуальное обучение и тематические занятия по запросу.</p></div>
+<div class="card lime rv"><h4>Корпоративным клиентам</h4><p>Английский язык и тренинги для команд.</p></div>
 </div>
 <p class="sub" style="margin-top:22px">Также есть курс Russian for English Speakers и онлайн-тест уровня.</p></section>
-<div class="cta-b rv"><div><div class="eyebrow" style="color:#ff8b97">Первый шаг</div><h2>Узнайте свой уровень и запишитесь на курс</h2></div><a href="https://wa.me/77014348816" class="btn btn-r">Написать в WhatsApp</a></div>
-<div class="contact" id="contact"><div class="card rv"><div class="eyebrow">Контакты</div><h4 style="margin-top:12px">г. Алматы, ул. Ауэзова 82</h4><p>угол пр. Абая, БЦ «Стройсистема», 3 этаж, каб. 311/2</p><p>+7 701 434 88 16 (WhatsApp)</p><p>ispeak.english@rambler.ru</p></div>
-<div class="card rv"><div class="eyebrow">Соцсети</div><h4 style="margin-top:12px">Мы на связи</h4><p>Instagram: ispeak_kz</p><p>Facebook: ispeak.kz</p></div></div>
+<div class="cta-b rv"><div><h2 style="margin-top:0">Узнайте свой уровень и запишитесь на курс</h2><p>Напишите в WhatsApp, и мы подскажем ближайшую группу.</p></div><a href="https://wa.me/77014348816" class="btn btn-k">Написать в WhatsApp</a></div>
+<div class="contact" id="contact"><div class="card rv"><span class="eyebrow">Контакты</span><h4 style="margin:16px 0 8px">г. Алматы, ул. Ауэзова 82</h4><p>угол пр. Абая, БЦ «Стройсистема», 3 этаж, каб. 311/2</p><p>+7 701 434 88 16 (WhatsApp)</p><p>ispeak.english@rambler.ru</p></div>
+<div class="card lav rv"><span class="eyebrow" style="background:#fff">Соцсети</span><h4 style="margin:16px 0 8px">Мы на связи</h4><p>Instagram: ispeak_kz</p><p>Facebook: ispeak.kz</p></div></div>
 <footer><div>iSpeak · Языковой центр, Алматы</div><div class="note">Неофициальный концепт редизайна. Тексты и контакты взяты с сайта ispeak.kz.</div></footer>
 </div>
 <div class="ribbon"><i></i>Redesign concept · demo</div>
