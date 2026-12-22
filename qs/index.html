@@ -1,76 +1,178 @@
 <!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>QS Hub — автоматизация бизнеса QS · концепт</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="c.css">
+<title>QS Hub — единый сервис для бизнеса QS · концепт</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0d10;--bg2:#13161b;--bg3:#1a1e25;--line:#252a33;--ac:#e8ff3d;--mut:#9aa1ae;--ok:#3ddc84}
-body{background:var(--bg);color:#fff}
-.hero-w{background:radial-gradient(900px 480px at 82% 0%,rgba(232,255,61,.16),transparent 62%),var(--bg);padding-bottom:70px}
-.brand{display:flex;align-items:center;gap:12px;font-size:var(--fs-md);font-weight:600}.brand i{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--ac);color:#0b0d10;font-style:normal;font-weight:600}
-.brand span{font-size:var(--fs-xs);color:var(--mut);font-weight:400;display:block;line-height:1.2}
-.btn-a{background:var(--ac);color:#0b0d10}.btn-l{border:1px solid #333a46;color:#fff}.btn-g{background:#25d366;color:#fff}
-.hero{padding:70px 0 0;max-width:820px}h1{margin:18px 0 24px}h1 em{font-style:normal;color:var(--ac)}.lead{font-size:var(--fs-lg);color:var(--mut);max-width:660px;margin-bottom:34px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}.eyebrow{color:var(--ac)}.sub{color:var(--mut)}
-.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}.pills span{padding:9px 16px;border-radius:99px;background:var(--bg2);border:1px solid var(--line);font-size:var(--fs-sm);color:var(--mut)}
-.card{background:var(--bg2);border:1px solid var(--line)}.card p{color:var(--mut)}.card:hover{border-color:var(--ac)}
-.card .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:rgba(232,255,61,.12);color:var(--ac);font-weight:600;margin-bottom:22px}
-.card ul{list-style:none;margin-top:14px;color:var(--mut)}.card li{padding:6px 0;border-top:1px solid var(--line)}
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px;counter-reset:s}
-.flow .card::before{counter-increment:s;content:"0" counter(s);display:block;color:var(--ac);font-weight:600;margin-bottom:26px}
-.dash{margin-top:40px;background:var(--bg2);border:1px solid var(--line);border-radius:28px;overflow:hidden}
-.dtop{display:flex;align-items:center;gap:10px;padding:16px 22px;border-bottom:1px solid var(--line);font-size:var(--fs-sm);color:var(--mut)}.dtop i{width:10px;height:10px;border-radius:50%;background:#3a404c}
-.dtop .tag{margin-left:auto;font-size:var(--fs-xs);padding:5px 12px;border-radius:99px;background:rgba(232,255,61,.12);color:var(--ac)}
-.dbody{display:grid;grid-template-columns:190px 1fr;min-height:420px}
-.side{border-right:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:6px;font-size:var(--fs-sm);color:var(--mut)}
-.side a{padding:10px 12px;border-radius:10px}.side a.on{background:var(--bg3);color:#fff}
-.main{padding:24px}.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.kpi{background:var(--bg3);border-radius:18px;padding:18px}.kpi b{display:block;font-size:30px;letter-spacing:-.02em;line-height:1.1}.kpi span{font-size:var(--fs-xs);color:var(--mut)}
-table{width:100%;border-collapse:collapse;margin-top:22px;font-size:var(--fs-sm)}th{text-align:left;color:var(--mut);font-weight:400;padding:10px 8px;border-bottom:1px solid var(--line)}td{padding:12px 8px;border-bottom:1px solid var(--line)}
-.st{padding:4px 10px;border-radius:99px;font-size:var(--fs-xs)}.st.n{background:rgba(232,255,61,.14);color:var(--ac)}.st.w{background:rgba(255,159,10,.15);color:#ffb340}.st.d{background:rgba(61,220,132,.14);color:var(--ok)}
-.draw{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.box{border-radius:28px;padding:34px}.winner{font-size:64px;letter-spacing:-.03em;line-height:1;margin:18px 0;color:var(--ac);font-weight:600;min-height:64px}
-.cta-b{margin-top:90px;border-radius:34px;padding:54px;background:var(--ac);color:#0b0d10;display:grid;grid-template-columns:1.4fr .6fr;gap:30px;align-items:center}.cta-b .btn{background:#0b0d10;color:#fff;justify-self:end}
-.cta-b p{color:#2c320a}
-section{padding-top:90px}
-@media(max-width:1000px){.flow,.kpis{grid-template-columns:1fr 1fr}.dbody,.draw,.cta-b{grid-template-columns:1fr}.side{flex-direction:row;overflow:auto;border-right:0;border-bottom:1px solid var(--line)}.cta-b .btn{justify-self:start}}
-@media(max-width:600px){.flow,.kpis{grid-template-columns:1fr}.winner{font-size:48px}.cta-b{padding:30px}table{font-size:var(--fs-xs)}}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0e0f12;--bg2:#15171b;--line:#262930;--mut:#9ba0aa;--w:#fff;--fs-xs:12px;--fs-sm:14px;--fs-md:16px;--fs-lg:20px;--fs-h3:28px;--fs-h2:36px;--fs-h1:56px}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',system-ui,sans-serif;font-weight:400;background:var(--bg);color:var(--w);font-size:var(--fs-md);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}b,h1,h2,h3,h4{font-weight:600}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+/* nav */
+.top{position:absolute;inset:0 0 auto 0;z-index:5}
+nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+nav img{height:44px;display:block}
+.links{display:flex;gap:34px;font-size:var(--fs-sm)}.links a{color:#e6e7ea}.links a:hover{color:#fff;opacity:.7}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;border-radius:10px;font-size:var(--fs-sm);font-weight:600;border:1px solid #3a3e48;color:#fff;background:transparent;cursor:pointer;font-family:inherit;transition:.2s}
+.btn:hover{border-color:#fff}.btn.w{background:#fff;color:#0e0f12;border-color:#fff}.btn.w:hover{background:#dfe1e6}
+/* hero */
+.hero{position:relative;min-height:760px;display:flex;align-items:center;overflow:hidden;background:
+ radial-gradient(900px 520px at 78% 55%,rgba(255,255,255,.09),transparent 65%),
+ linear-gradient(180deg,#1a1c21 0%,#0e0f12 100%)}
+.hero::after{content:"";position:absolute;right:-6%;bottom:-18%;width:760px;height:760px;border-radius:50%;border:1px solid #2a2d35;box-shadow:0 0 0 90px rgba(255,255,255,.012),0 0 0 180px rgba(255,255,255,.01)}
+.hero>.wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:60px}
+h1{font-size:var(--fs-h1);line-height:1.1;letter-spacing:-.015em;margin-bottom:22px}
+.lead{color:var(--mut);font-size:var(--fs-lg);max-width:520px;margin-bottom:34px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.mark{justify-self:center;width:min(380px,100%);aspect-ratio:1;border-radius:50%;background:#000;display:grid;place-items:center;border:1px solid #2c2f37;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.mark img{width:68%}
+.ctr{text-align:center}
+h2{font-size:var(--fs-h2);line-height:1.2;letter-spacing:-.01em}
+.sub{color:var(--mut);margin-top:12px}
+section{padding:96px 0 0}
+/* model-style cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;transition:.2s}
+.card:hover{border-color:#4a4f5a;transform:translateY(-3px)}
+.card h4{font-size:var(--fs-lg)}.card small{color:var(--mut);font-size:var(--fs-xs);display:block;margin-top:2px}
+.art{height:130px;margin:22px 0;border-radius:10px;background:linear-gradient(135deg,#1d2026,#101216);border:1px solid var(--line);display:grid;place-items:center;font-size:44px;font-weight:600;color:#3a3f4a;letter-spacing:.02em}
+.card ul{list-style:none;color:var(--mut);font-size:var(--fs-sm);margin-bottom:22px;flex:1}.card li{padding:5px 0}
+.card .btn{width:100%;padding:12px}
+.tag{display:inline-block;font-size:var(--fs-xs);color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:3px 10px;margin-top:8px}
+/* features row */
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;margin-top:80px;padding:44px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.feat svg{width:34px;height:34px;stroke:#fff;fill:none;stroke-width:1.5;margin-bottom:14px}
+.feat h4{font-size:var(--fs-sm);margin-bottom:6px}.feat p{color:var(--mut);font-size:var(--fs-xs)}
+/* split panel */
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:0;margin-top:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--bg2)}
+.split .txt{padding:54px 44px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.split .txt p{color:var(--mut);margin:14px 0 26px}
+.dash{background:#0b0c0f;padding:26px;border-left:1px solid var(--line)}
+.dtop{display:flex;justify-content:space-between;font-size:var(--fs-xs);color:var(--mut);margin-bottom:16px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:14px}.kpi b{display:block;font-size:var(--fs-h3);line-height:1.1}.kpi span{font-size:var(--fs-xs);color:var(--mut)}
+table{width:100%;border-collapse:collapse;margin-top:18px;font-size:var(--fs-xs)}th{text-align:left;color:var(--mut);font-weight:400;padding:8px 6px;border-bottom:1px solid var(--line)}td{padding:11px 6px;border-bottom:1px solid var(--line)}
+.st{padding:3px 10px;border-radius:99px;border:1px solid #3a3e48;font-size:var(--fs-xs)}
+/* draw */
+.draw{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:36px}
+.box ul{list-style:none;color:var(--mut);margin-top:16px}.box li{padding:10px 0;border-top:1px solid var(--line);font-size:var(--fs-sm)}
+.win{font-size:72px;font-weight:600;line-height:1;letter-spacing:-.02em;margin:22px 0 28px;min-height:72px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;text-align:center}
+.stats div{padding:10px 0;border-left:1px solid var(--line)}.stats div:first-child{border:0}
+.stats b{display:block;font-size:48px;font-weight:400;letter-spacing:-.02em;line-height:1.2}.stats span{color:var(--mut);font-size:var(--fs-sm)}
+.note{color:var(--mut);font-size:var(--fs-xs);text-align:center;margin-top:12px}
+/* cta+footer */
+.cta-b{margin-top:96px;border:1px solid var(--line);border-radius:18px;padding:54px;display:flex;justify-content:space-between;align-items:center;gap:30px;background:linear-gradient(135deg,#1a1c21,#0e0f12)}
+.cta-b p{color:var(--mut);margin-top:10px;max-width:560px}
+footer{margin-top:96px;border-top:1px solid var(--line);padding:50px 0 40px}
+.fg{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr;gap:30px;font-size:var(--fs-sm)}
+.fg img{height:50px;margin-bottom:14px}.fg h5{font-size:var(--fs-sm);margin-bottom:12px;font-weight:600}.fg a,.fg p{display:block;color:var(--mut);padding:3px 0;font-size:var(--fs-sm)}
+.legal{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:var(--fs-xs)}
+.ribbon{position:fixed;right:18px;bottom:18px;background:#1b1d22;border:1px solid var(--line);color:var(--mut);font-size:var(--fs-xs);padding:8px 14px;border-radius:99px;z-index:9}
+.rv{opacity:0;transform:translateY(18px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:1000px){.cards,.feat,.stats{grid-template-columns:1fr 1fr}.hero .wrap,.split,.draw,.fg{grid-template-columns:1fr}.links{display:none}.mark{width:240px}.dash{border-left:0;border-top:1px solid var(--line)}.cta-b{flex-direction:column;align-items:flex-start}:root{--fs-h1:40px}}
+@media(max-width:600px){.cards,.feat,.kpis,.stats{grid-template-columns:1fr}.stats div{border:0;border-top:1px solid var(--line)}.hero{min-height:0;padding:110px 0 60px}.split .txt{padding:34px 24px}.cta-b{padding:30px}.win{font-size:52px}:root{--fs-h1:34px;--fs-h2:28px}th:nth-child(3),td:nth-child(3){display:none}}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{padding:10px 16px;border:1px solid #3a3e48;border-radius:99px;font-size:var(--fs-sm);cursor:pointer;background:transparent;color:#fff;font-family:inherit}.chip.on{background:#fff;color:#0e0f12;border-color:#fff}
+.lbl{font-size:var(--fs-xs);color:var(--mut);margin-top:18px}
+input.f,select.f{width:100%;background:#0b0c0f;border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:#fff;font-family:inherit;font-size:var(--fs-sm);margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
+.feed{margin-top:14px}.feed .row{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line);font-size:var(--fs-sm)}.feed .row span{color:var(--mut)}
+.feed .new{animation:fl 1.6s}@keyframes fl{from{background:rgba(255,255,255,.12)}to{background:transparent}}
+.phone{width:300px;margin:0 auto;border:1px solid #333845;border-radius:34px;padding:18px;background:#0b0c0f}
+.phone h5{font-size:var(--fs-md)}.phone small{color:var(--mut);font-size:var(--fs-xs)}
+.ck{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:var(--fs-sm);cursor:pointer}.ck i{width:18px;height:18px;border:1px solid #4a4f5a;border-radius:5px;display:grid;place-items:center;font-style:normal;font-size:12px}.ck.on i{background:#fff;color:#0e0f12;border-color:#fff}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}.ph div{aspect-ratio:1;border:1px dashed #3a3e48;border-radius:8px;display:grid;place-items:center;color:var(--mut);font-size:var(--fs-xs)}
+.steps{display:flex;gap:6px;margin-top:12px}.steps button{flex:1;padding:9px 2px;border-radius:8px;border:1px solid #3a3e48;background:transparent;color:#fff;font-family:inherit;font-size:11px;cursor:pointer}.steps button.on{background:#fff;color:#0e0f12;border-color:#fff}
+.msg{margin-top:14px;background:#1b1d22;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:var(--fs-sm);color:#e6e7ea;min-height:54px}
+.stg{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:20px}.stg div{border:1px solid var(--line);border-radius:10px;padding:12px 8px;text-align:center;font-size:var(--fs-xs);color:var(--mut);cursor:pointer}.stg div.on{background:#fff;color:#0e0f12;border-color:#fff}
+.sum{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:var(--fs-sm)}.sum.t{font-size:var(--fs-lg);font-weight:600}
+@media(max-width:1000px){.two{grid-template-columns:1fr}}@media(max-width:600px){.stg{grid-template-columns:1fr 1fr}.phone{width:100%}}
 </style></head><body>
-<div class="hero-w"><div class="wrap">
-<nav><a href="#" class="brand"><i>QS</i><div>QS Hub<span>единый сервис для бизнеса</span></div></a>
-<div class="links"><a href="#biz">Направления</a><a href="#panel">Панель владельца</a><a href="#draw">Розыгрыши</a><a href="#how">Как работает</a></div>
-<div class="r"><a href="#contact" class="btn btn-a" style="padding:13px 22px">Обсудить</a></div></nav>
-<header class="hero"><div class="eyebrow">Автосервис · Детейлинг · Розыгрыши</div>
-<h1>Все заявки, записи и розыгрыши <em>в одном сервисе</em></h1>
-<p class="lead">Клиент пишет в Instagram, WhatsApp или Telegram, а вы видите его в одной панели: запись, статус работы, участие в розыгрыше и напоминание о следующем визите.</p>
-<div class="cta"><a href="#panel" class="btn btn-a">Посмотреть панель</a><a href="#draw" class="btn btn-l">Попробовать розыгрыш</a></div>
-<div class="pills"><span>Instagram</span><span>WhatsApp</span><span>Telegram-бот</span><span>Сайт</span><span>Kaspi</span></div></header>
-</div></div>
+<div class="hero">
+<div class="top"><div class="wrap"><nav><a href="#"><img src="logo.png" alt="QS Autoservice by Qumarbek Serzhan"></a>
+<div class="links"><a href="#biz">Направления</a><a href="#booking">Запись</a><a href="#intake">Приёмка</a><a href="#order">Заказ авто</a><a href="#draw">Розыгрыши</a></div>
+<a href="#contact" class="btn">Оставить заявку</a></nav></div></div>
+<div class="wrap"><div><h1>Весь бизнес QS<br>в одном сервисе</h1>
+<p class="lead">Заявки из Instagram, WhatsApp и Telegram, записи в автосервис и детейлинг, розыгрыши и клиентская база. Всё в одной панели.</p>
+<div class="cta"><a href="#panel" class="btn w">Смотреть панель</a><a href="#draw" class="btn">Попробовать розыгрыш</a></div></div>
+<div class="mark"><img src="logo.png" alt="QS"></div></div></div>
 <div class="wrap">
-<section id="biz"><div class="rv"><div class="eyebrow">Направления</div><h2>Что автоматизируем</h2><p class="sub">Услуги взяты из ваших аккаунтов @qs_autoservice и @qs_detailing.kz.</p></div>
-<div class="grid g3" style="margin-top:40px">
-<div class="card rv"><div class="ic">01</div><h4>QS Autoservice</h4><p>Шымкент, ул. Кожанова 1/10</p><ul><li>Ремонт ходовой части</li><li>Ремонт двигателей</li><li>Электрика</li><li>Онлайн-запись, напоминания о ТО, статус «машина готова»</li></ul></div>
-<div class="card rv"><div class="ic">02</div><h4>QS Detailing Center</h4><p>Шымкент, ул. Кожанова 1/10</p><ul><li>Полировка</li><li>Бронепленка</li><li>Химчистка</li><li>Шумоизоляция</li><li>Запись по календарю, фото «до/после», напоминание об уходе</li></ul></div>
-<div class="card rv"><div class="ic">03</div><h4>Розыгрыши в блоге</h4><p>Для аудитории @qumarbek.s</p><ul><li>Участие через бота или страницу</li><li>Проверка подписок</li><li>Случайный выбор победителя</li><li>Телефоны участников попадают в базу</li></ul></div>
+<section id="biz"><div class="ctr rv"><h2>Направления</h2><p class="sub">Услуги взяты из аккаунтов @qs_autoservice и @qs_detailing.kz</p></div>
+<div class="cards">
+<div class="card rv"><h4>QS Autoservice</h4><small>Шымкент, ул. Кожанова 1/10</small><div class="art">QS</div><ul><li>Ремонт ходовой части</li><li>Ремонт двигателей</li><li>Электрика</li></ul><a class="btn" href="#panel">Подробнее</a></div>
+<div class="card rv"><h4>QS Detailing</h4><small>Шымкент, ул. Кожанова 1/10</small><div class="art">D</div><ul><li>Полировка</li><li>Бронепленка</li><li>Химчистка</li><li>Шумоизоляция</li></ul><a class="btn" href="#panel">Подробнее</a></div>
+<div class="card rv"><h4>Розыгрыши</h4><small>Блог @qumarbek.s</small><div class="art">№</div><ul><li>Участие через бота</li><li>Проверка подписок</li><li>Честный выбор победителя</li></ul><a class="btn" href="#draw">Подробнее</a></div>
+<div class="card rv"><h4>Авто под заказ</h4><small>Модуль, если актуально</small><div class="art">→</div><ul><li>Этапы заказа</li><li>Калькулятор стоимости</li><li>Статусы в Telegram</li></ul><a class="btn" href="#contact">Обсудить</a></div>
 </div>
-<p class="sub" style="margin-top:20px">Дополнительные модули по желанию: этапы заказа и калькулятор (если актуально для пригона авто), страница для рекламодателей.</p></section>
-<section id="panel"><div class="rv"><div class="eyebrow">Панель владельца</div><h2>Весь бизнес на одном экране</h2><p class="sub">Макет интерфейса. Цифры и строки в нём примерные, для показа логики.</p></div>
-<div class="dash rv"><div class="dtop"><i></i><i></i><i></i><span>qs-hub / панель</span><span class="tag">пример данных</span></div>
-<div class="dbody"><div class="side"><a class="on">Заявки</a><a>Записи</a><a>Клиенты</a><a>Розыгрыши</a><a>Рассылки</a><a>Отзывы</a></div>
-<div class="main"><div class="kpis"><div class="kpi"><b>24</b><span>новых заявок сегодня</span></div><div class="kpi"><b>9</b><span>записей на неделю</span></div><div class="kpi"><b>3</b><span>машины готовы к выдаче</span></div><div class="kpi"><b>1 250</b><span>участников розыгрыша</span></div></div>
+<div class="feat">
+<div class="rv"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><h4>Единая база клиентов</h4><p>Одна карточка на человека</p></div>
+<div class="rv"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h4>Онлайн-запись</h4><p>Календарь и напоминания</p></div>
+<div class="rv"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-4-7.5M21 4v5h-5"/></svg><h4>Статусы работ</h4><p>«Машина готова» в мессенджер</p></div>
+<div class="rv"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg><h4>Рассылки</h4><p>ТО, акции, розыгрыши</p></div>
+</div></section>
+<section id="panel"><div class="split rv"><div class="txt"><h2>Панель владельца</h2><p>Все заявки, записи и участники розыгрышей на одном экране, в том числе с телефона. Макет ниже показывает логику, данные в нём примерные.</p><a href="#contact" class="btn w">Обсудить</a></div>
+<div class="dash"><div class="dtop"><span>qs-hub / заявки</span><span>пример данных</span></div>
+<div class="kpis"><div class="kpi"><b>24</b><span>новых заявок</span></div><div class="kpi"><b>9</b><span>записей на неделю</span></div><div class="kpi"><b>3</b><span>к выдаче</span></div><div class="kpi"><b>1 250</b><span>участников</span></div></div>
 <table><thead><tr><th>Источник</th><th>Направление</th><th>Запрос</th><th>Статус</th></tr></thead><tbody>
-<tr><td>Instagram</td><td>Детейлинг</td><td>Бронепленка, запись</td><td><span class="st n">Новая</span></td></tr>
-<tr><td>WhatsApp</td><td>Автосервис</td><td>Диагностика ходовой</td><td><span class="st w">В работе</span></td></tr>
-<tr><td>Telegram</td><td>Розыгрыш</td><td>Участие, номер выдан</td><td><span class="st d">Готово</span></td></tr>
-<tr><td>Сайт</td><td>Автосервис</td><td>Замена масла</td><td><span class="st n">Новая</span></td></tr>
-</tbody></table></div></div></div></section>
-<section id="draw"><div class="rv"><div class="eyebrow">Розыгрыши</div><h2>Розыгрыш, который собирает клиентов</h2><p class="sub">Нажмите кнопку: демо выбирает случайный номер из примерного списка.</p></div>
-<div class="draw"><div class="box card rv"><h4>Как это работает</h4><ul><li>Подписчик пишет боту и получает свой номер</li><li>Бот проверяет подписку на ваши аккаунты</li><li>В день розыгрыша победитель выбирается случайно</li><li>Результат публикуется с журналом, чтобы всё было честно</li><li>Контакты участников остаются в базе для рассылок</li></ul></div>
-<div class="box card rv"><div class="eyebrow">Победитель (демо)</div><div class="winner" id="w">№ —</div><button class="btn btn-a" id="go">Выбрать победителя</button><p style="margin-top:14px;font-size:var(--fs-xs)">Случайный номер из 1 250 примерных участников.</p></div></div></section>
-<section id="how"><div class="rv"><div class="eyebrow">Как работает</div><h2>Путь клиента</h2></div>
-<div class="flow"><div class="card rv"><h4>Пришёл</h4><p>Reels, розыгрыш или реклама приводят в бота и на сайт.</p></div><div class="card rv"><h4>Записался</h4><p>Выбрал услугу и время, заявка сразу в панели.</p></div><div class="card rv"><h4>Получил сервис</h4><p>Статусы работ приходят ему в мессенджер.</p></div><div class="card rv"><h4>Вернулся</h4><p>Напоминание о ТО, акции и новые розыгрыши.</p></div></div></section>
-<div class="cta-b rv" id="contact"><div><h2 style="margin-top:0">Покажу, как это будет работать для QS</h2><p>Это концепт. Начнём с одного направления и соберём то, что даст отдачу быстрее всего. Стоимость обсудим после уточнения задач.</p></div><a class="btn" href="https://wa.me/77475776440?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5">Написать Руслану</a></div>
-<footer><div>QS Hub · концепт для бренда QS, Шымкент</div><div class="note">Неофициальный концепт. Данные в панели примерные. Названия и услуги взяты из открытых Instagram-аккаунтов qumarbek.s, qs_autoservice, qs_detailing.kz.</div></footer>
+<tr><td>Instagram</td><td>Детейлинг</td><td>Бронепленка</td><td><span class="st">Новая</span></td></tr>
+<tr><td>WhatsApp</td><td>Автосервис</td><td>Диагностика ходовой</td><td><span class="st">В работе</span></td></tr>
+<tr><td>Telegram</td><td>Розыгрыш</td><td>Участие, номер выдан</td><td><span class="st">Готово</span></td></tr>
+<tr><td>Сайт</td><td>Автосервис</td><td>Замена масла</td><td><span class="st">Новая</span></td></tr></tbody></table></div></div></section>
+
+<section id="booking"><div class="ctr rv"><h2>Онлайн-запись: автосервис и детейлинг</h2><p class="sub">Выберите услугу и время. Заявка сразу попадает в панель мастера</p></div>
+<div class="two"><div class="box rv"><div class="tabs" id="dir"><button class="chip on" data-d="a">Автосервис</button><button class="chip" data-d="d">Детейлинг</button></div>
+<div class="lbl">Услуга</div><div class="tabs" id="svc"></div>
+<div class="lbl">Время</div><div class="tabs" id="slot"><button class="chip on">Завтра 10:00</button><button class="chip">Завтра 12:30</button><button class="chip">Завтра 15:00</button><button class="chip">Пт 11:00</button></div>
+<input class="f" id="nm" placeholder="Имя и номер телефона"><button class="btn w" id="bk" style="margin-top:14px;width:100%">Записаться</button></div>
+<div class="box rv"><h4>Панель мастера: новые записи</h4><p class="note" style="text-align:left">Тоже пример: в рабочей версии приходят реальные заявки</p><div class="feed" id="feed"><div class="row"><b>Бронепленка</b><span>Детейлинг · Instagram · Пт 11:00</span></div><div class="row"><b>Диагностика ходовой</b><span>Автосервис · WhatsApp · сегодня 16:00</span></div></div></div></div></section>
+<section id="intake"><div class="ctr rv"><h2>Приёмка автомобиля мастером</h2><p class="sub">Экран на телефоне работника: осмотр, фото, статус. Клиент получает уведомление сам</p></div>
+<div class="two"><div class="box rv"><div class="phone"><small>Приёмка · пример</small><h5>Седан, гос. номер 000 AAA 00</h5><small>Услуга: ремонт ходовой части</small>
+<div class="lbl">Чек-лист осмотра</div><div id="cl"><div class="ck"><i></i>Кузов без новых повреждений</div><div class="ck"><i></i>Пробег записан</div><div class="ck"><i></i>Личные вещи убраны</div><div class="ck"><i></i>Согласована работа</div></div>
+<div class="ph"><div>+ фото</div><div>+ фото</div><div>+ фото</div></div>
+<input class="f" placeholder="Комментарий мастера" style="margin:0 0 4px">
+<div class="steps" id="stp"><button class="on">Принята</button><button>В работе</button><button>Готова</button></div></div></div>
+<div class="box rv"><h4>Что получает клиент</h4><p class="note" style="text-align:left">Сообщение уходит в WhatsApp или Telegram автоматически</p><div class="msg" id="msg">Ваш автомобиль принят в QS. Мы сообщим о каждом этапе.</div>
+<ul style="list-style:none;color:var(--mut);font-size:var(--fs-sm);margin-top:18px"><li style="padding:8px 0;border-top:1px solid var(--line)">Акт приёмки с фото сохраняется в карточке авто</li><li style="padding:8px 0;border-top:1px solid var(--line)">История обслуживания хранится в базе клиента</li><li style="padding:8px 0;border-top:1px solid var(--line)">После выдачи клиенту приходит просьба об отзыве</li></ul></div></div></section>
+<section id="order"><div class="ctr rv"><h2>Авто под заказ</h2><p class="sub">Пример модуля. Включаем только если направление действительно есть у QS</p></div>
+<div class="two"><div class="box rv"><h4>Этапы заказа</h4><div class="stg" id="stg"><div class="on">Заявка</div><div>Подбор</div><div>Оплата</div><div>В пути</div><div>Выдача</div></div><div class="msg" id="smsg" style="margin-top:18px">Заявка принята. Менеджер уточнит пожелания.</div></div>
+<div class="box rv"><h4>Калькулятор (условный)</h4><p class="note" style="text-align:left">Ставки в демо условные, реальные задаёт владелец</p>
+<select class="f" id="cn"><option value="900">Страна: Китай</option><option value="1100">Страна: Грузия</option><option value="800">Страна: ОАЭ</option></select>
+<input class="f" id="pr" type="number" value="10000" placeholder="Цена авто, $">
+<div style="margin-top:14px"><div class="sum"><span>Цена авто</span><span id="c1"></span></div><div class="sum"><span>Доставка</span><span id="c2"></span></div><div class="sum"><span>Таможня (условно 20%)</span><span id="c3"></span></div><div class="sum t"><span>Итого</span><span id="c4"></span></div></div></div></div></section>
+<section id="draw"><div class="ctr rv"><h2>Розыгрыш, который собирает клиентов</h2><p class="sub">Нажмите кнопку: демо выберет случайный номер из примерного списка</p></div>
+<div class="draw"><div class="box rv"><h4>Как это работает</h4><ul><li>Подписчик пишет боту и получает номер</li><li>Бот проверяет подписку на аккаунты</li><li>Победитель выбирается случайно</li><li>Результат публикуется с журналом</li><li>Контакты остаются в базе для рассылок</li></ul></div>
+<div class="box rv"><small style="color:var(--mut)">Победитель (демо)</small><div class="win" id="w">№ —</div><button class="btn w" id="go">Выбрать победителя</button><p class="note" style="text-align:left">Случайный номер из 1 250 примерных участников</p></div></div></section>
+<section id="why"><div class="ctr rv"><h2>Сильная аудитория уже есть</h2><p class="sub">Данные из открытых профилей Instagram</p></div>
+<div class="stats rv"><div><b>311 тыс.</b><span>подписчиков в блоге</span></div><div><b>36,6 тыс.</b><span>QS Autoservice</span></div><div><b>19,3 тыс.</b><span>QS Detailing</span></div><div><b>2</b><span>направления в одном месте</span></div></div></section>
+<div class="cta-b rv" id="contact"><div><h2>Покажу, как это будет работать для QS</h2><p>Это концепт. Начнём с одного направления и соберём то, что даст отдачу быстрее всего. Стоимость обсудим после уточнения задач.</p></div><a class="btn w" href="https://wa.me/77475776440">Написать Руслану</a></div>
 </div>
-<div class="ribbon"><i></i>Concept · demo</div>
-<script src="c.js"></script>
-<script>document.getElementById('go').onclick=function(){var w=document.getElementById('w'),n=0,t=setInterval(function(){w.textContent='№ '+(1+Math.floor(Math.random()*1250));if(++n>14){clearInterval(t)}},70)}</script>
-</body></html>
+<footer><div class="wrap"><div class="fg"><div><img src="logo.png" alt="QS"><p>Единый сервис для бизнеса QS, Шымкент.</p></div>
+<div><h5>Направления</h5><a href="#biz">Автосервис</a><a href="#biz">Детейлинг</a><a href="#draw">Розыгрыши</a></div>
+<div><h5>Instagram</h5><a href="https://www.instagram.com/qumarbek.s/">@qumarbek.s</a><a href="https://www.instagram.com/qs_autoservice/">@qs_autoservice</a><a href="https://www.instagram.com/qs_detailing.kz/">@qs_detailing.kz</a></div>
+<div><h5>Автор концепта</h5><p>Исин Руслан, Алматы</p><a href="https://ruxxl.github.io/portfolio/">Портфолио</a><a href="https://wa.me/77475776440">WhatsApp +7 747 577 6440</a><a href="https://t.me/ISNRUS">Telegram @ISNRUS</a></div></div>
+<div class="legal">Неофициальный концепт. Логотип и названия взяты из открытых Instagram-аккаунтов, данные в панели примерные. Не является готовой системой.</div></div></footer>
+<div class="ribbon">Concept · demo</div>
+<script>
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+document.getElementById('go').onclick=function(){var w=document.getElementById('w'),n=0,t=setInterval(function(){w.textContent='№ '+(1+Math.floor(Math.random()*1250));if(++n>14)clearInterval(t)},70)};
+
+var SV={a:['Диагностика','Ходовая часть','Двигатель','Электрика'],d:['Полировка','Бронепленка','Химчистка','Шумоизоляция']},cd='a';
+function chips(el){el.onclick=function(e){if(e.target.classList.contains('chip')){[].forEach.call(el.children,function(c){c.classList.remove('on')});e.target.classList.add('on')}}}
+function rs(){var el=document.getElementById('svc');el.innerHTML=SV[cd].map(function(x,i){return '<button class="chip'+(i?'':' on')+'">'+x+'</button>'}).join('')}
+rs();['svc','slot'].forEach(function(i){chips(document.getElementById(i))});
+document.getElementById('dir').onclick=function(e){var d=e.target.dataset.d;if(!d)return;cd=d;[].forEach.call(this.children,function(c){c.classList.toggle('on',c===e.target)});rs()};
+document.getElementById('bk').onclick=function(){var v=function(id){return document.querySelector('#'+id+' .on').textContent},n=document.getElementById('nm').value||'Новый клиент';
+var r=document.createElement('div');r.className='row new';r.innerHTML='<b></b><span></span>';r.children[0].textContent=v('svc');r.children[1].textContent=(cd=='a'?'Автосервис':'Детейлинг')+' · сайт · '+v('slot')+' · '+n;document.getElementById('feed').prepend(r)};
+document.getElementById('cl').onclick=function(e){var c=e.target.closest('.ck');if(c){c.classList.toggle('on');c.firstChild.textContent=c.classList.contains('on')?'✓':''}};
+var M=['Ваш автомобиль принят в QS. Мы сообщим о каждом этапе.','Работа началась. Мастер уже занимается вашим автомобилем.','Автомобиль готов! Можно забирать. Оставьте, пожалуйста, отзыв.'];
+document.getElementById('stp').onclick=function(e){var i=[].indexOf.call(this.children,e.target);if(i<0)return;[].forEach.call(this.children,function(c,k){c.classList.toggle('on',k===i)});document.getElementById('msg').textContent=M[i]};
+var SM=['Заявка принята. Менеджер уточнит пожелания.','Подобраны варианты, клиент выбирает.','Оплата подтверждена, заказ оформлен.','Автомобиль в пути. Статус виден в Telegram.','Автомобиль готов к выдаче.'];
+document.getElementById('stg').onclick=function(e){var i=[].indexOf.call(this.children,e.target);if(i<0)return;[].forEach.call(this.children,function(c,k){c.classList.toggle('on',k<=i&&k===i)});document.getElementById('smsg').textContent=SM[i]};
+function calc(){var p=+document.getElementById('pr').value||0,d=+document.getElementById('cn').value,t=p*.2,f=function(x){return '$'+Math.round(x).toLocaleString('ru')};c1.textContent=f(p);c2.textContent=f(d);c3.textContent=f(t);c4.textContent=f(p+d+t)}
+pr.oninput=cn.onchange=calc;calc();
+</script></body></html>
